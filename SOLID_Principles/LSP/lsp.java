@@ -5,21 +5,17 @@ interface PaymentMethod{
 }
 
 class CreditCard implements PaymentMethod{
-    public CreditCard(){
-        System.out.println("Paying through Credit Card");
-    }
     @Override
     public void pay(){
+        System.out.println("Paying through Credit Card");
         System.out.println("Payment Successful");
     }
 }
 
 class GiftCard implements PaymentMethod{
-    public GiftCard(){
-        System.out.println("Paying through Gift Card");
-    }
     @Override
     public void pay(){
+        System.out.println("Paying through Gift Card");
         System.out.println("Payment Successful");
     }
 }
