@@ -8,7 +8,7 @@ class RazorPayGateway{
 
 class OrderService {
     RazorPayGateway payGateway=new RazorPayGateway();
-    void order(double amount){
+    void processOrder(double amount){
         System.out.println("Validating Order!!!");
         payGateway.processPayment(amount);    // It depending on the low-level module RazorPayGateway(Tight Coupling)
         System.out.println("Order Confirmed!!!");
@@ -18,7 +18,7 @@ class OrderService {
 public class WithoutDip{
     public static void main(String[] args) {
         OrderService newOrder=new OrderService();
-        newOrder.order(1200);
+        newOrder.processOrder(1200);
     }
 }
 
